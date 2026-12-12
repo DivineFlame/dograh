@@ -150,6 +150,7 @@ services:
       PUBLIC_HOST: "${PUBLIC_HOST:?PUBLIC_HOST is required}"
       PUBLIC_BASE_URL: "https://${PUBLIC_HOST}"
       BACKEND_API_ENDPOINT: "https://${PUBLIC_HOST}"
+      UI_APP_URL: "${UI_APP_URL:-http://localhost:3010}"
 
       DATABASE_URL: "postgresql+asyncpg://postgres:${POSTGRES_PASSWORD}@postgres:5432/postgres"
       REDIS_URL: "redis://:${REDIS_PASSWORD}@redis:6379"
